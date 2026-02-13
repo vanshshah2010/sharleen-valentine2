@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sharleen 💖</title>
+
+<style>
+body {
+    background: linear-gradient(45deg, #ff1493, #ff69b4);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.neon {
+    font-size: 3em;
+    color: white;
+    text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff1493, 0 0 40px #ff69b4;
+    animation: neonGlow 2s infinite alternate;
+}
+@keyframes neonGlow {
+    from { text-shadow: 0 0 10px #ff00ff; }
+    to { text-shadow: 0 0 40px #ff69b4; }
+}
+
+.page { display: none; }
+.page.active { display: block; }
+
+button {
+    background: #ff1493;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.2em;
+    border-radius: 10px;
+    margin: 10px;
+    cursor: pointer;
+}
+button:hover { background: #ff69b4; }
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+}
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+.firework {
+    position: fixed;
+    width: 4px;
+    height: 4px;
+    background: white;
+    border-radius: 50%;
+    animation: explode 1.2s linear forwards;
+}
+@keyframes explode {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(30); opacity: 0; }
+}
+
+#loveText {
+    font-size: 1.2em;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: auto;
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="neon">Sharleen 💖</h1>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+<h2>Hey Sharleen, Will You Be My Valentine? 💕</h2>
+<p>From your Vansh 😘</p>
+<button onclick="yesClicked()">YES 💖</button>
+<button onclick="showNoMessage()">No 😢</button>
+<p id="noMessage" style="display:none;">no bachhaa click on yes jaldi se 😈</p>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+<h2>Pickup Lines for You 😘</h2>
+<p>You are my Google because you have everything I search 💕</p>
+<p>Are you WiFi? Because I feel the connection 📶</p>
+
+<p>Are you a star? Because you light up my world ✨</p>
+<p>Are you a camera? Because I smile when I see you 📸</p>
+<p>Are you a magician? Because you make my heart disappear 💘</p>
+<p>Is your name Sharleen? Because my heart spells love when I see you 💞</p>
+<p>Do you have a map? I keep getting lost in your eyes 🗺️</p>
+<p>Are you made of copper and tellurium? Because you’re Cu-Te 😉</p>
+<p>If loving you was a subject, I’d top the class 📚</p>
+<p>You’re my favorite notification 💬</p>
+<p>You’re the reason my phone battery dies—I keep staring at you 🔋</p>
+<p>Are you heaven? Because I’m falling for you 😇</p>
+
+<button onclick="nextPage(3)">Next 💋</button>
+</div>
+
+<!-- PAGE 3 -->
+<div id="page3" class="page">
+<h2>Why I Love You 💕</h2>
+<p>I don’t need reasons. I just love you, bachaaa 😘</p>
+<p>You make my day better without even trying.</p>
+
+<p>Your laugh is my favorite sound.</p>
+<p>You make boring days exciting.</p>
+<p>You understand me even when I’m quiet.</p>
+<p>You are soft, kind, and caring.</p>
+<p>You make me feel safe.</p>
+<p>You motivate me without forcing.</p>
+<p>You accept me as I am.</p>
+<p>You are my peace.</p>
+<p>You are my chaos in the best way.</p>
+<p>You are simply you—and I love that.</p>
+
+<button onclick="nextPage(4)">Next 💋</button>
+</div>
+
+<!-- PAGE 4 -->
+<div id="page4" class="page">
+<h2>Top Reasons Why I Love You 💖</h2>
+<p>1) wha reasons i dont need reasons to love you mwuahhhh</p>
+<p>2) you listen to my yapp 🤭🤭</p>
+<p>3) i love you</p>
+<p>4) i love youu</p>
+<p>5) i lovee youuu</p>
+<p>6) you make me happy always</p>
+<p>7) your smile is magical</p>
+<p>8) you are my favorite person</p>
+<button onclick="nextPage(5)">Next 💋</button>
+</div>
+
+<!-- PAGE 5 -->
+<div id="page5" class="page">
+<h2>Roses for You 🌹</h2>
+<p>🌹🌹🌹💋💋💋🌹🌹🌹</p>
+<p>You're the peanut butter to my jelly, the mac to my cheese 🧀💖</p>
+
+<p>🌹🌹🌹🌹🌹🌹🌹🌹🌹🌹</p>
+<p>💋💋💋💋💋💋💋💋💋💋</p>
+<p>Each rose means I love you.</p>
+<p>Each kiss means I miss you.</p>
+<p>Each heart means I choose you.</p>
+<p>You deserve all the flowers in the world.</p>
+<p>You deserve all my kisses.</p>
+<p>You deserve all my love.</p>
+<p>You're my bouquet of happiness.</p>
+<p>Forever my rose.</p>
+<p>Forever my love.</p>
+
+<button onclick="nextPage(6)">Next 💋</button>
+</div>
+
+<!-- PAGE 6 -->
+<div id="page6" class="page">
+<h2>Forever Promise 💖</h2>
+<p>I will always love you Sharleen 💞</p>
+<p>I’ll be with you in ups and downs and always support you.</p>
+
+<p>I promise to stay loyal.</p>
+<p>I promise to respect you.</p>
+<p>I promise to listen.</p>
+<p>I promise to care.</p>
+<p>I promise to protect your heart.</p>
+<p>I promise to choose you.</p>
+<p>I promise to stay.</p>
+<p>I promise to love harder.</p>
+<p>I promise you’re never alone.</p>
+<p>I promise you’re mine forever.</p>
+
+<button onclick="nextPage(7)">Next 💋</button>
+</div>
+
+<!-- PAGE 7 -->
+<div id="page7" class="page">
+<h2>Hugs & Kisses 💋🤗</h2>
+<p>💋🤗🌹💋🤗🌹💋🤗</p>
+<p>Infinite hugs and kisses for you.</p>
+
+<p>🤗🤗🤗🤗🤗</p>
+<p>💋💋💋💋💋</p>
+<p>Virtual hugs for you.</p>
+<p>Virtual kisses for you.</p>
+<p>Real hugs when I see you.</p>
+<p>Real kisses when you smile.</p>
+<p>You deserve unlimited cuddles.</p>
+<p>You deserve unlimited love.</p>
+<p>You are my hug place.</p>
+<p>You are my kiss reason.</p>
+
+<button onclick="nextPage(8)">Next 💋</button>
+</div>
+
+<!-- PAGE 8 -->
+<div id="page8" class="page">
+<h2>Forever Love 💖</h2>
+<p>I love you more than Virat Kohli ❤️</p>
+
+<p>You are my forever person.</p>
+<p>You are my always.</p>
+<p>You are my future.</p>
+<p>You are my today.</p>
+<p>You are my heartbeat.</p>
+<p>You are my happiness.</p>
+<p>You are my favorite thought.</p>
+<p>You are my comfort.</p>
+<p>You are my dream girl.</p>
+<p>You are my everything.</p>
+
+<button onclick="nextPage(9)">Next 💋</button>
+</div>
+
+<!-- PAGE 9 -->
+<div id="page9" class="page">
+<h2>For My Cutuu Sharleen 💗</h2>
+<div id="loveText"></div>
+</div>
+
+<script>
+function nextPage(n){
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById("page"+n).classList.add("active");
+if(n==9) typeLoveText();
+}
+
+function yesClicked(){
+nextPage(2);
+for(let i=0;i<40;i++){
+let f=document.createElement("div");
+f.className="firework";
+f.style.left=Math.random()*100+"vw";
+f.style.top=Math.random()*100+"vh";
+document.body.appendChild(f);
+setTimeout(()=>f.remove(),1200);
+}
+}
+
+function showNoMessage(){
+document.getElementById("noMessage").style.display="block";
+}
+
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+let emojis=["❤️","🌹","💋","💖","😘"];
+h.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(Math.random()*20+10)+"px";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},300);
+
+setInterval(()=>{
+for(let i=0;i<8;i++){
+let f=document.createElement("div");
+f.className="firework";
+f.style.left=Math.random()*100+"vw";
+f.style.top=Math.random()*100+"vh";
+document.body.appendChild(f);
+setTimeout(()=>f.remove(),1200);
+}
+},4000);
+
+let loveMessage = `Sharleen, I love you more than I can ever properly explain in words. 
+Your smile is the cutest thing I’ve ever seen, and it honestly makes my whole day brighter. 
+Whenever you smile, it feels like everything around me becomes calm and happy at the same time. 
+There’s something so pure and warm about it that I never get tired of seeing it. 
+
+Your eyes are beautiful in a way that feels comforting. 
+They have this soft shine that makes me feel safe and understood, even when you don’t say anything. 
+You have this natural beauty that doesn’t need filters, edits, or anything extra—you’re already perfect just the way you are. 
+
+Your cuteness is not just how you look, but how you talk, how you react, and how you care. 
+The way you listen to me, the way you laugh, the way you get shy sometimes—it all makes me love you even more. 
+You have this special energy that makes people around you feel better without even trying. 
+
+I love you for who you are, not for any reason or condition. 
+You are special to me in ways I can’t compare to anyone else. 
+You are my favorite person, my comfort, and my happiness. 
+And honestly, I just feel lucky that you are mine.`;
+
+let i=0;
+function typeLoveText(){
+let box=document.getElementById("loveText");
+box.innerHTML="";
+i=0;
+let typing=setInterval(()=>{
+if(i<loveMessage.length){
+box.innerHTML+=loveMessage.charAt(i);
+i++;
+} else clearInterval(typing);
+},20);
+}
+</script>
+
+</body>
+</html>
